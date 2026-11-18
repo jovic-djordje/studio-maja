@@ -1,5 +1,7 @@
 import "./App.css";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
+
 import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import Footer from "./components/Footer";
@@ -27,6 +29,8 @@ function App() {
           <Footer />
         </div>
       </PixelTransition>
+
+      <Analytics />
     </Router>
   );
 }
